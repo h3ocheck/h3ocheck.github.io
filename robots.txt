@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://h3ocheck.github.io/sitemap.xml
